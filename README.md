@@ -55,8 +55,6 @@ sweet-bakery/
 
 ## 📸 Tangkapan Layar Aplikasi (Screenshots)
 
-> *Simpan hasil tangkapan layar ke dalam folder `docs/screenshots/` di repositori agar tampil otomatis pada bagian ini.*
-
 | Halaman Pelanggan | Halaman Admin | 
 | :---: | :---: | 
 | ![Beranda & Katalog](docs/screenshots/customer-catalog.png) | ![Dasbor Admin](docs/screenshots/admin-dashboard.png) | 
